@@ -1,0 +1,174 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    line-height: 1.5;
+    font-weight: 400;
+    font-family: "Inter" , sans-serif;
+    scroll-behavior: smooth;
+}
+ul li{
+    list-style: none;
+    font-size: 20px;
+}
+header{
+    position: sticky;
+    top: 0;
+    background: white;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px;
+    margin: 0 auto;
+    max-width: 1300px;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+}
+nav ul li:hover{
+   border-bottom: 2px solid rgb(172, 170, 170);
+   color: black;
+}
+main{
+    max-width: 1200px;
+    margin: 0 auto;
+} 
+.Hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin: 30px;
+}
+.Hero_text h1{
+    font-size: 70px;
+    font-weight: 650;
+}
+.Hero_text p{
+    font-size: 30px;
+}
+.Hero_image img{
+    height: 400px;
+}
+.Hero_card{
+    display: flex;
+    justify-content: center;
+    box-shadow: 0px 6px 6px rgb(192, 188, 188);
+    border: 1px solid #e2e2e2;
+    border-radius: 5px;
+    margin: 40px 10px;
+    margin-top: 70px;
+    align-items: center;
+    max-width: 1150px;
+}
+.Card_content{
+    padding: 0 90px;
+}
+.content p, h1{
+    padding-top: 20px;
+}
+.button{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.read_btn{
+    border: none;
+    background: white;
+    font-weight: 700;
+    border-bottom: 1px solid transparent;
+}
+.read_btn:hover{
+    border-bottom: 1px solid #ccc;
+}
+.content h1{
+    font-size: 30px;
+    font-weight: 700;
+}
+.section{
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    align-items: center;
+    gap: 140px;
+    margin-right: 40px;
+    margin-top: 50px;
+}
+.context h1{
+    font-size: 50px;
+    font-weight: 700;
+}
+.Card_context{
+    padding: 0 90px;
+}
+.context p{
+    font-size: 18px;
+    padding-top: 30px;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+footer ul{
+    display: flex;
+    gap: 50px;
+}
+.see{
+    display: flex;
+    flex-direction: column;
+    justify-self: flex-end;
+    border: none;
+    padding: 7px 18px;
+    background-color: #6B46C1;
+    color: white;
+    font-weight: 600;
+    font-size: 17px;
+    margin-right: 55px;
+    margin: 20px 35px;
+    border-radius: 5px;
+}
+.banner_img img{
+    width: 100%;
+}
+.post h1{
+    font-size: 50px;
+}
+.about_author{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 10px;
+}
+.post hr{
+    margin: 40px 0;
+}
+hr{
+    margin: 40px 0;
+    max-width: 1200px;
+    margin-left: 150px;
+}
+article{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.post article h1{
+    font-size: 30px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+}
